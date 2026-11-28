@@ -9,5 +9,5 @@ A stylized 3D dragon character created using Autodesk Maya and Substance 3D Pain
   
 ## How to Run the Interactive Stage
 1. Navigate to the **Releases** tab on the right side of this repository.
-2. Download `Spaceship_Build.zip`.
-3. Extract the folder and run `stage.exe` to launch the pre-rendered environment.
+2. Download `3D-dragon.zip`.
+3. Extract the folder and run `FIT1033_CharacterStage_001.exe` to launch the pre-rendered environment.
